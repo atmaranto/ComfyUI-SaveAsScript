@@ -61,6 +61,10 @@ jobs:
           cp -r extension ComfyUI/custom_nodes/ComfyUI-SaveAsScript
           pip install -r ComfyUI/custom_nodes/ComfyUI-SaveAsScript/requirements.txt
 
+      - name: Install Atomic
+        run: |
+          apt-get install libatomic1
+
       - name: Install Playwright
         run: |
           pip install playwright
